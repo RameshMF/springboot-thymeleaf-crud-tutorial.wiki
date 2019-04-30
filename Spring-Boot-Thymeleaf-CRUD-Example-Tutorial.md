@@ -469,3 +469,7 @@ diagram here
 
 diagram here
 
+# 10. Conclusion
+In this tutorial, we learned how to build a basic CRUD web application with Spring Boot and Thymeleaf.
+
+The source code of this tutorial is available on my GitHub Repository - https://github.com/RameshMF/springboot-thymeleaf-crud-tutorial.
