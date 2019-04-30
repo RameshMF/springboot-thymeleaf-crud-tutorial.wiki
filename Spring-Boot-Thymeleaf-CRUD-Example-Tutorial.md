@@ -95,7 +95,7 @@ diagram here
     </build>
 </project>
 ```
-
+Note that we’re going with the default values, I haven’t added a application.properties configuration file.
 # 4. Domain Layer
 The domain layer is a collection of entity objects and related business logic that is designed to represent the enterprise business model. Let's create a JPA Student entity:
 ```java
