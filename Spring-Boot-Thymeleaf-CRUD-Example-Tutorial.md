@@ -1,6 +1,6 @@
 In this tutorial, we’ll learn how to develop a CRUD web application with Spring Boot and Thymeleaf.
 
-What we'll Build?
+# What we'll Build?
 We are building a CRUD Web application for Student entity (create student, list students, update student and delete student) using Spring boot and Thymeleaf. Let's use an H2 database for quick setup and running this web application.
 
 diagram here
@@ -23,7 +23,9 @@ diagram here
 5. The Repository Layer
 6. The Controller Layer
 7. The View Layer
-8. Demo
+8. Running the Application
+9. Demo
+10. Conclusion
 
 # 1. Creating a Spring Boot Application
 There are many ways to create a Spring Boot application. You can refer below articles to create a Spring Boot application.
@@ -450,7 +452,7 @@ public class Application {
     }
 }
 ```
-# Demo
+# 9. Demo
 Let's access above-deployed web application using http://localhost:8080
 Initially, you don't have any students in the list so let's add a new student first.
 ## Add Student
