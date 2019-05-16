@@ -70,7 +70,7 @@ public class AppConfig {
 
 }
 ```
-##Enabling @AspectJ Support with XML Configuration
+## Enabling @AspectJ Support with XML Configuration
 To enable @AspectJ support with XML-based configuration, use the aop:aspectj-autoproxy element, as the following example shows:
 ```xml
 <aop:aspectj-autoproxy/>
@@ -80,10 +80,11 @@ With @AspectJ support enabled, any bean defined in your application context with
 
 ## Using XML Configuration
 Below XML bean shows a regular bean definition in the application context that points to a bean class that has the @Aspect annotation:
-
+```xml
 <bean id="myAspect" class="org.xyz.NotVeryUsefulAspect">
     <!-- configure properties of the aspect here -->
 </bean>
+```
 ## Using Annotation
 Below code shows a LoggingAspect class definition, which is annotated with the org.aspectj.lang.annotation.Aspect annotation;
 ```java
