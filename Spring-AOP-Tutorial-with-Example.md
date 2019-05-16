@@ -306,6 +306,28 @@ Action taken by an aspect at a particular join point. Different types of advice 
 
 In our example, logBeforeAllMethods(), logBeforeGetEmployee(), logBeforeAddEmployee(), logAfterAllMethods(), logAfterGetEmployee(), and logAfterAddEmployee() methods are advices.
 
+Spring AOP includes the following types of advice:
+
+1. Before advice: Advice that runs before a join point but that does not have the ability to prevent execution flow proceeding to the join point (unless it throws an exception).
+
+Understand Before advice with an example at 
+2. After returning advice: Advice to be run after a join point completes normally (for example, if a method returns without throwing an exception).
+
+Understand After returning with an example at 
+
+3. After throwing advice: Advice to be executed if a method exits by throwing an exception.
+
+Understand After throwing advice with an example at 
+
+4. After (finally) advice: Advice to be executed regardless of the means by which a join point exits (normal or exceptional return).
+
+Understand After advice with an example at 
+
+5. Around advice: Advice that surrounds a join point such as a method invocation. This is the most powerful kind of advice. Around advice can perform custom behavior before and after the method invocation. It is also responsible for choosing whether to proceed to the join point or to shortcut the advised method execution by returning its own return value or throwing an exception.
+
+Understand Around advice with an example at 
+
+
 ## Pointcut
 
 A Pointcut is a predicate that helps match an Advice to be applied by an Aspect at a particular JoinPoint.
@@ -332,17 +354,7 @@ An object created by the AOP framework in order to implement the aspect contract
 In our example, a proxy object is created when we ask the bean reference for EmployeeService class. 
 
 
-Spring AOP includes the following types of advice:
 
-1. Before advice: Advice that runs before a join point but that does not have the ability to prevent execution flow proceeding to the join point (unless it throws an exception).
-
-2. After returning advice: Advice to be run after a join point completes normally (for example, if a method returns without throwing an exception).
-
-3. After throwing advice: Advice to be executed if a method exits by throwing an exception.
-
-4. After (finally) advice: Advice to be executed regardless of the means by which a join point exits (normal or exceptional return).
-
-5. Around advice: Advice that surrounds a join point such as a method invocation. This is the most powerful kind of advice. Around advice can perform custom behavior before and after the method invocation. It is also responsible for choosing whether to proceed to the join point or to shortcut the advised method execution by returning its own return value or throwing an exception.
 
 # Enabling @AspectJ Support
 
