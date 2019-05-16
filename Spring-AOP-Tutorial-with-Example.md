@@ -59,3 +59,39 @@ Spring AOP includes the following types of advice:
 
 * Around advice: Advice that surrounds a join point such as a method invocation. This is the most powerful kind of advice. Around advice can perform custom behavior before and after the method invocation. It is also responsible for choosing whether to proceed to the join point or to shortcut the advised method execution by returning its own return value or throwing an exception.
 
+# Enabling @AspectJ Support
+
+## Enabling @AspectJ Support with Java Configuration
+To enable @AspectJ support with Java @Configuration, add the @EnableAspectJAutoProxy annotation, as the following example shows:
+```java
+@Configuration
+@EnableAspectJAutoProxy
+public class AppConfig {
+
+}
+```
+##Enabling @AspectJ Support with XML Configuration
+To enable @AspectJ support with XML-based configuration, use the aop:aspectj-autoproxy element, as the following example shows:
+```xml
+<aop:aspectj-autoproxy/>
+```
+# Declaring an Aspect
+With @AspectJ support enabled, any bean defined in your application context with a class that is an @AspectJ aspect (has the @Aspect annotation) is automatically detected by Spring and used to configure Spring AOP. 
+
+## Using XML Configuration
+Below XML bean shows a regular bean definition in the application context that points to a bean class that has the @Aspect annotation:
+
+<bean id="myAspect" class="org.xyz.NotVeryUsefulAspect">
+    <!-- configure properties of the aspect here -->
+</bean>
+## Using Annotation
+Below code shows a LoggingAspect class definition, which is annotated with the org.aspectj.lang.annotation.Aspect annotation;
+```java
+package org.xyz;
+import org.aspectj.lang.annotation.Aspect;
+```
+@Aspect
+public class LoggingAspect {
+
+}
+```
